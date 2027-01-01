@@ -4,7 +4,7 @@ A learning and project portfolio for a Generative AI & Prompt Engineering intern
 
 ## Live project
 
-**Prompt Makeover Studio:** [Open the interactive demo](https://mahirlokare.github.io/PromptForge-AI/)
+**Prompt Makeover Studio:** The interactive demo source is included in this repository. A hosted demo URL has not yet been configured; run it locally using the steps below.
 
 The studio is a client-side educational demo. It builds structured prompts in the browser using a deterministic template; it does not call ChatGPT, Claude, Gemini or another LLM API. No API key is required.
 
