@@ -98,7 +98,7 @@ The prompt studio creates a well-structured prompt; it does not generate or fact
 | 1 | Prompt makeover | Documented; interactive demo included |
 | 2 | Fact-checked study notes | Prepared: notes, claim ledger, error audit and comparison workspace |
 | 3 | Prompt library for a job role | Complete: 10 prompts, examples, few-shot pattern and EvidenceGate tool |
-| 4 | AI helper mini-tool | Planned |
+| 4 | AI helper mini-tool | Complete: bilingual ShopMate, six question types, unknown-answer fallback and three documented test conversations |
 | 5–6 | Capstone: AI workflow for a real user | Planned |
 
 ## Author
@@ -150,3 +150,16 @@ Week 3 includes **EvidenceGate**, an interactive customer-support reply auditor 
 - [x] Public Week 3 page: https://mahirlokare.github.io/PromptForge-AI/week-3/
 
 **Testing honesty:** Example outputs and test-matrix expected results are not presented as external-model test results. EvidenceGate uses local phrase-based heuristics and does not semantically verify claims against policy. Human review remains mandatory.
+
+
+## Week 4 — ShopMate AI Helper
+
+**Client story:** A shop owner needs replies to common WhatsApp questions in Hindi and English.
+
+- [Open the live Week 4 ShopMate helper](https://mahirlokare.github.io/PromptForge-AI/week-4/)
+- [Read the Week 4 implementation README](week-4/README.md)
+- [Review three test conversations](week-4/test-conversations.md)
+
+The interactive mini-tool handles six intents: opening hours, location, delivery, payment, returns/refunds and product information. The shop owner can edit the sample business knowledge. It uses bilingual keyword rules and answers from the configured fields. Unknown or unconfirmed specific-stock questions trigger an explicit “I don't know” response rather than a fabricated answer.
+
+**Implementation boundary:** This is a working client-side prototype, not a connected WhatsApp Business bot or external LLM. It requires no API key, and it does not claim to access live stock or send messages. See the Week 4 README for limitations and production next steps.
