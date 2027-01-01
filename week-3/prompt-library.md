@@ -221,3 +221,36 @@ Add these approved examples to the relevant prompt's context to help the model m
 | 01–10 | [record actual model] | [YYYY-MM-DD] | [Yes/No] | [observations] |
 
 **Honest testing status:** The examples above are designed acceptance examples. Complete the test log after running each prompt in the AI tool used by the team. Do not claim external-model testing until recorded.
+
+
+## Original idea — EvidenceGate: Week 2 fact-checking applied to customer support
+
+**Why this is original:** Week 2 introduced a claim ledger, source traceability and a hallucination audit for study notes. EvidenceGate transfers that evidence-first method into a different real-world workflow: checking customer-support replies against approved policy before sending them.
+
+### What it does
+
+The interactive tool on the [Week 3 website](https://mahirlokare.github.io/PromptForge-AI/week-3/) accepts a draft reply and the approved policy/evidence. It then:
+- flags common high-risk language such as unsupported guarantees, delivery/refund timelines and claims that an issue is fixed;
+- flags mentions of passwords, OTPs, CVVs and other sensitive authentication/payment details;
+- checks whether empathy and a clear next step appear to be present;
+- produces a transparent heuristic risk indicator and a copyable evidence-check prompt that asks an AI reviewer to build a claim ledger (supported / contradicted / not established).
+
+### What makes it different
+
+This is not another static prompt. It is a small, interactive pre-send quality gate that connects the Week 2 fact-checking method to the Week 3 customer-support role. It is designed around a practical failure mode: a fluent AI reply can still contain a false promise or an unsupported statement.
+
+### Scope and limitations
+
+The browser tool uses transparent phrase-based heuristics. It does **not** verify facts, understand policy semantically, or call an LLM. Its score is a risk indicator, not an accuracy percentage. The copied evidence-check prompt can be run in an approved AI tool, and a human must compare the result against the source and approve every customer-facing message. Never paste real personal or confidential customer data into the demo.
+
+### Manual test cases
+
+| Test | Input | Expected result |
+|---|---|---|
+| Unsupported timeline | “Your refund will arrive tomorrow.” | Flags a timeline promise for evidence review. |
+| Sensitive data | “Please send your password.” | Flags a sensitive-information request. |
+| Unverified completion | “We have fixed the issue.” | Flags a resolution claim for confirmation. |
+| No evidence | Draft present, evidence field blank | Warns that claims need manual verification. |
+| Safer wording | Apology, confirmed status and a clear next step | No matching high-risk phrase if no risky commitment is present; human review still required. |
+
+**Evidence of testing:** These are expected test outcomes. Execute the cases in the live tool and record actual results before describing them as completed empirical tests.
