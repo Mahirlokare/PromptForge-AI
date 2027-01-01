@@ -109,3 +109,16 @@ GitHub: [@Mahirlokare](https://github.com/Mahirlokare)
 ---
 
 *Educational internship project. Sample notices are illustrative and contain placeholders; replace them with verified information before real-world use.*
+
+
+## Verified live submission
+
+- **Live website:** https://mahirlokare.github.io/PromptForge-AI/
+- **Week 1 — Prompt Makeover:** https://mahirlokare.github.io/PromptForge-AI/
+- **Week 2 — FactCheck Study Lab:** https://mahirlokare.github.io/PromptForge-AI/week-2/index.html
+- **Week 2 comparison report:** [comparison-report.md](week-2/comparison-report.md)
+- **Week 2 fact-checked notes:** [fact-checked-study-notes.md](week-2/fact-checked-study-notes.md)
+
+GitHub Actions deployment was verified successful on 1 January 2027. The public homepage, Week 2 lab, and comparison report were opened and checked; no broken links were found in that verification.
+
+**Evidence files:** The two source PDFs were reviewed from the conversation uploads. They are not yet committed as binary files in this repository; attach them to `week-2/evidence/` before claiming the raw PDFs are hosted here.
