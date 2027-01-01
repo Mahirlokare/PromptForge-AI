@@ -132,3 +132,8 @@ GitHub Actions deployment was verified successful on 1 January 2027. The public 
 - [Read all 10 prompts, examples, few-shot patterns and safety checklist](week-3/prompt-library.md)
 
 Includes ten reusable prompts for first responses, policy explanations, troubleshooting, handovers, delay updates, missing information, escalations, resolution replies, FAQs and pre-send quality review. Each includes an example input, illustrative output and quality check. The few-shot stretch task provides three on-brand examples. Example outputs are labelled illustrative; complete the test log against the organisation's chosen AI model before claiming empirical model testing.
+
+
+### Original idea — EvidenceGate
+
+Week 3 includes **EvidenceGate**, an interactive customer-support reply auditor inspired by Week 2's fact-checking and claim-ledger workflow. It flags common risky promises, sensitive-data requests and missing evidence cues, then provides a copyable evidence-check prompt. The checker is a transparent heuristic (not an LLM or factual verifier); the score is not an accuracy percentage. See the [live EvidenceGate tool](https://mahirlokare.github.io/PromptForge-AI/week-3/#evidence-gate) and its [design, limitations and test cases](week-3/prompt-library.md#original-idea--evidencegate-week-2-fact-checking-applied-to-customer-support).
