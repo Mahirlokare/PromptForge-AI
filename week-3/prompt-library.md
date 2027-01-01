@@ -233,7 +233,7 @@ The interactive tool on the [Week 3 website](https://mahirlokare.github.io/Promp
 - flags common high-risk language such as unsupported guarantees, delivery/refund timelines and claims that an issue is fixed;
 - flags mentions of passwords, OTPs, CVVs and other sensitive authentication/payment details;
 - checks whether empathy and a clear next step appear to be present;
-- produces a transparent heuristic risk indicator and a copyable evidence-check prompt that asks an AI reviewer to build a claim ledger (supported / contradicted / not established).
+- produces a severity-based triage summary (without a misleading numeric accuracy score) and a copyable evidence-check prompt that asks an AI reviewer to build a claim ledger (supported / contradicted / not established).
 
 ### What makes it different
 
@@ -241,7 +241,7 @@ This is not another static prompt. It is a small, interactive pre-send quality g
 
 ### Scope and limitations
 
-The browser tool uses transparent phrase-based heuristics. It does **not** verify facts, understand policy semantically, or call an LLM. Its score is a risk indicator, not an accuracy percentage. The copied evidence-check prompt can be run in an approved AI tool, and a human must compare the result against the source and approve every customer-facing message. Never paste real personal or confidential customer data into the demo.
+The browser tool uses transparent phrase-based heuristics. It does **not** verify facts, understand policy semantically, or call an LLM. The earlier numeric score was removed because phrase matching cannot measure factual accuracy. Results now show detected risk patterns and severity, never a probability or safety guarantee. The copied evidence-check prompt can be run in an approved AI tool, and a human must compare the result against the source and approve every customer-facing message. Never paste real personal or confidential customer data into the demo.
 
 ### Manual test cases
 
@@ -254,3 +254,38 @@ The browser tool uses transparent phrase-based heuristics. It does **not** verif
 | Safer wording | Apology, confirmed status and a clear next step | No matching high-risk phrase if no risky commitment is present; human review still required. |
 
 **Evidence of testing:** These are expected test outcomes. Execute the cases in the live tool and record actual results before describing them as completed empirical tests.
+
+
+## Final submission — implementation, risk controls and verification
+
+### Improvements made to EvidenceGate
+
+- Removed the numeric score because a phrase-based checker cannot calculate factual accuracy or a defensible probability of safety.
+- Replaced the score with severity labels: Critical, High, Medium or No listed pattern detected.
+- Tightened sensitive-credential detection to focus on language that appears to request disclosure, reducing false alarms when a reply simply reminds customers not to share passwords.
+- Tightened timeline and resolution checks to look for future commitments or claims of completed work.
+- Kept a clear warning that no detected phrase does not mean the reply is factually correct.
+- Escaped user-provided text before displaying it in the results panel to reduce HTML injection risk.
+- Added a graceful message if clipboard access is unavailable.
+- Preserved the copyable evidence-review prompt, sample case, clear action and human-review requirement.
+
+### Test matrix and expected results
+
+| Test case | Draft text | Expected result |
+|---|---|---|
+| Credential solicitation | “Please send your password so we can verify your account.” | Critical sensitive-credential flag |
+| Safe privacy reminder | “Never share your password or OTP with anyone.” | No credential-request flag |
+| Refund commitment | “We guarantee your refund.” | High financial commitment flag |
+| Delivery promise | “Your order will arrive tomorrow.” | High timeline flag |
+| Completed work claim | “We have fixed the issue.” | High resolution-claim flag |
+| Absolute certainty | “This will definitely work.” | Medium absolute-assurance flag |
+| Missing evidence | Any draft with policy field blank | Explicit manual-verification warning |
+| No matching pattern | Neutral draft with no listed risky phrase | “No listed pattern detected”; not a safety pass |
+| HTML-like input | Draft contains `<script>` text | Displayed as text, not executed |
+| Empty draft | Blank draft field | Validation message; no audit run |
+
+**Verification boundary:** The live browser sample-case check previously confirmed the original five-risk sample. The updated checks above are documented expected outcomes; do not label every row as empirically tested until each is executed in the deployed version.
+
+### Submission statement
+
+EvidenceGate is an original interactive extension of the Week 2 fact-checking workflow into the Week 3 customer-support role. It demonstrates risk-aware prompt engineering, transparent rule-based triage, evidence-oriented review and responsible limitations. It is a human-assist tool, not an autonomous decision-maker.
