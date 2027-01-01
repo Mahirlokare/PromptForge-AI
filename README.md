@@ -61,6 +61,18 @@ No build step or package installation is required.
 2. Open `index.html` in a modern browser.
 3. Choose a notice type, add details and generate a prompt.
 
+
+## Week 2 — Fact-Checked Study Notes
+
+**Topic:** How Artificial Neural Networks Learn — forward propagation, loss, backpropagation and gradient descent.
+
+- [Open the Week 2 interactive FactCheck Study Lab](week-2/index.html)
+- [Read the fact-checked study notes and claim ledger](week-2/fact-checked-study-notes.md)
+- [Use the two-tool comparison protocol](week-2/ai-tool-comparison-protocol.md)
+- [Tool A raw-output worksheet](week-2/tool-a-output.md) · [Tool B raw-output worksheet](week-2/tool-b-output.md)
+
+The claim ledger maps each factual claim to a supporting source. The error-audit section uses clearly labelled illustrative misconceptions, not fabricated quotations attributed to an external AI product. The stretch comparison is prepared but remains incomplete until two actual AI outputs are collected, checked and scored.
+
 ## Learning notes
 
 - [Beginner notes: Generative AI & Prompt Engineering](learning-notes/beginner-notes.md)
