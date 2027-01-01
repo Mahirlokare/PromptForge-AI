@@ -4,7 +4,7 @@ A learning and project portfolio for a Generative AI & Prompt Engineering intern
 
 ## Live project
 
-**Prompt Makeover Studio:** The interactive demo source is included in this repository. A hosted demo URL has not yet been configured; run it locally using the steps below.
+**Prompt Makeover Studio:** The interactive demo source is included in this repository. GitHub Pages deployment is configured through the repository Actions workflow. Once the first deployment succeeds, the public site will be available at [PromptForge AI](https://mahirlokare.github.io/PromptForge-AI/).
 
 The studio is a client-side educational demo. It builds structured prompts in the browser using a deterministic template; it does not call ChatGPT, Claude, Gemini or another LLM API. No API key is required.
 
@@ -66,7 +66,7 @@ No build step or package installation is required.
 
 **Topic:** How Artificial Neural Networks Learn — forward propagation, loss, backpropagation and gradient descent.
 
-- [Open the Week 2 interactive FactCheck Study Lab](week-2/index.html)
+- [Open the Week 2 interactive FactCheck Study Lab](https://mahirlokare.github.io/PromptForge-AI/week-2/)
 - [Read the fact-checked study notes and claim ledger](week-2/fact-checked-study-notes.md)
 - [Use the two-tool comparison protocol](week-2/ai-tool-comparison-protocol.md)
 - [Tool A raw-output worksheet](week-2/tool-a-output.md) · [Tool B raw-output worksheet](week-2/tool-b-output.md)
