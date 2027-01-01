@@ -8,7 +8,7 @@ https://mahirlokare.github.io/PromptForge-AI/week-4/
 
 ## What it does
 
-ShopMate is a responsive, WhatsApp-style bilingual shop assistant mini-tool. It answers six common question types from an editable shop profile:
+ShopMate is a responsive, WhatsApp-style bilingual shop assistant mini-tool. It answers six common customer-question types, plus shop-name lookup from an editable shop profile:
 
 1. Opening hours
 2. Shop location
