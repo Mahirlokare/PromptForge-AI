@@ -158,7 +158,7 @@ Week 3 includes **EvidenceGate**, an interactive customer-support reply auditor 
 
 - [Open the live Week 4 ShopMate helper](https://mahirlokare.github.io/PromptForge-AI/week-4/)
 - [Read the Week 4 implementation README](week-4/README.md)
-- [Review three test conversations](week-4/test-conversations.md)
+- [Review five sample test conversations](week-4/test-conversations.md)
 
 The interactive mini-tool handles six intents: opening hours, location, delivery, payment, returns/refunds and product information. The shop owner can edit the sample business knowledge. It uses bilingual keyword rules and answers from the configured fields. Unknown or unconfirmed specific-stock questions trigger an explicit “I don't know” response rather than a fabricated answer.
 
