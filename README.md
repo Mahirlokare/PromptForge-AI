@@ -4,7 +4,7 @@ A learning and project portfolio for a Generative AI & Prompt Engineering intern
 
 ## Live project
 
-**Prompt Makeover Studio:** The interactive demo source is included in this repository. GitHub Pages deployment is configured through the repository Actions workflow. Once the first deployment succeeds, the public site will be available at [PromptForge AI](https://mahirlokare.github.io/PromptForge-AI/).
+**Prompt Makeover Studio:** The interactive demo source is included in this repository. GitHub Actions publishes the static site to the `gh-pages` branch. To activate the public site once, open **Settings → Pages**, choose **Deploy from a branch**, select `gh-pages` and `/ (root)`, then Save. The public site URL is [PromptForge AI](https://mahirlokare.github.io/PromptForge-AI/) after GitHub Pages finishes provisioning.
 
 The studio is a client-side educational demo. It builds structured prompts in the browser using a deterministic template; it does not call ChatGPT, Claude, Gemini or another LLM API. No API key is required.
 
