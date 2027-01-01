@@ -122,3 +122,13 @@ GitHub: [@Mahirlokare](https://github.com/Mahirlokare)
 GitHub Actions deployment was verified successful on 1 January 2027. The public homepage, Week 2 lab, and comparison report were opened and checked; no broken links were found in that verification.
 
 **Evidence files:** The two source PDFs were reviewed from the conversation uploads. They are not yet committed as binary files in this repository; attach them to `week-2/evidence/` before claiming the raw PDFs are hosted here.
+
+
+## Week 3 — Prompt Library for Customer Support
+
+**Role:** Customer Support Specialist at a small company.
+
+- [Open the interactive Week 3 prompt library](https://mahirlokare.github.io/PromptForge-AI/week-3/)
+- [Read all 10 prompts, examples, few-shot patterns and safety checklist](week-3/prompt-library.md)
+
+Includes ten reusable prompts for first responses, policy explanations, troubleshooting, handovers, delay updates, missing information, escalations, resolution replies, FAQs and pre-send quality review. Each includes an example input, illustrative output and quality check. The few-shot stretch task provides three on-brand examples. Example outputs are labelled illustrative; complete the test log against the organisation's chosen AI model before claiming empirical model testing.
