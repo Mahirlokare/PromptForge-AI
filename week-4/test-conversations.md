@@ -1,6 +1,6 @@
 # Week 4 — ShopMate test conversations
 
-These are reproducible acceptance-test conversations for the local demo, using the sample shop profile in `index.html`. They document the actual expected deterministic responses; run each prompt in the live page to reproduce.
+These are sample, reproducible acceptance-test conversations for the local demo, using the sample shop profile in `index.html`. They document the actual expected deterministic responses; run each prompt in the live page to reproduce.
 
 ## Test 1 — Opening hours and address (English)
 
@@ -52,3 +52,12 @@ These are reproducible acceptance-test conversations for the local demo, using t
 - It handles six question categories with English and common Hindi keyword patterns.
 - The shop profile is editable during the current page session. No customer conversation or shop data is transmitted by this static demo.
 - Keyword routing may miss paraphrases or ambiguous questions. A production version should add tested multilingual intent classification, a controlled knowledge base, consent-aware logging and a human handoff.
+
+
+## Test 5 — Shop-name lookup (English)
+
+**Customer:** What is your shop name?
+
+**ShopMate:** Our shop name is: City Mart.
+
+**Checks:** The assistant answers using the editable shop-name field.
