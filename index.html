@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="PromptForge AI is a prompt engineering workbench for improving coaching-centre notices with role, context, task, format and factual safeguards.">
+  <title>PromptForge AI — Prompt Makeover Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">P</span><span>PromptForge<span class="brand-ai"> AI</span><small>MAKEOVER STUDIO</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <a class="nav active" href="#studio">✦ <span>Prompt studio</span></a>
+      <a class="nav" href="#examples">▤ <span>Example library</span></a>
+      <a class="nav" href="#method">⌘ <span>Method</span></a>
+      <div class="side-note"><span class="live-dot"></span> Local demo · No API key needed</div>
+      <div class="sidebar-bottom"><div class="avatar">ML</div><div><b>Prompt Engineer</b><small>Week 1 · Prompt Makeover</small></div></div>
+    </aside>
+    <main>
+      <header class="topbar"><div><span class="eyebrow">GENERATIVE AI · INTERNSHIP PROJECT</span><h1>Prompt Makeover Studio</h1><p>Turn robotic instructions into clear, human-centred prompts.</p></div><span class="pill"><span class="live-dot"></span> Interactive demo</span></header>
+      <section class="stats"><div class="stat"><span>NOTICE SCENARIOS</span><b>05</b><small>Ready-to-use examples</small></div><div class="stat"><span>PROMPT FRAMEWORK</span><b>R · C · T · F</b><small>Role, context, task, format</small></div><div class="stat"><span>QUALITY GUARDRAILS</span><b>06</b><small>Clarity and factual checks</small></div></section>
+      <section class="studio panel" id="studio">
+        <div class="section-head"><div><span class="eyebrow">01 / PROMPT WORKSPACE</span><h2>Build a better prompt</h2><p>Choose a notice type, edit its details and generate a structured prompt.</p></div><span class="step">STEP 1 OF 3</span></div>
+        <div class="workspace-grid">
+          <div class="form-col">
+            <label for="scenario">NOTICE TYPE</label><select id="scenario"><option value="fee">Fee payment reminder</option><option value="exam">Examination announcement</option><option value="cancel">Class cancellation</option><option value="batch">New batch announcement</option><option value="holiday">Holiday announcement</option></select>
+            <div class="field-row"><div><label for="audience">AUDIENCE</label><select id="audience"><option>Students and parents</option><option>Students</option><option>Parents</option><option>Teaching staff</option></select></div><div><label for="tone">TONE</label><select id="tone"><option>Warm and professional</option><option>Friendly and conversational</option><option>Formal and concise</option><option>Encouraging</option></select></div></div>
+            <label for="details">VERIFIED DETAILS / CONTEXT</label><textarea id="details" rows="5" placeholder="Example: Fee deadline is 15 January. Office contact: 98765 43210."></textarea>
+            <div class="hint">Tip: Enter only confirmed facts. The prompt will instruct the model not to invent missing information.</div>
+            <button class="primary" id="generate">✦ Generate improved prompt <span>→</span></button>
+          </div>
+          <div class="result-col">
+            <div class="result-head"><div><span class="eyebrow">YOUR OUTPUT</span><h3>Improved prompt</h3></div><button class="copy" id="copyPrompt">Copy prompt</button></div>
+            <div class="prompt-output" id="promptOutput" aria-live="polite">Select a notice type and choose <b>Generate improved prompt</b>. Your structured prompt will appear here.</div>
+            <div class="framework"><span><b>R</b> Role</span><span><b>C</b> Context</span><span><b>T</b> Task</span><span><b>F</b> Format</span></div>
+            <div class="quality"><div><b>Prompt quality checklist</b><span id="qualityCount">0 / 6 checks</span></div><div class="meter"><i id="qualityBar"></i></div><small id="qualityText">Generate a prompt to run the checklist.</small></div>
+          </div>
+        </div>
+      </section>
+      <section class="panel examples" id="examples"><div class="section-head"><div><span class="eyebrow">02 / LEARN BY COMPARISON</span><h2>Before vs. after</h2><p>See how adding structure changes the instruction.</p></div><span class="step">5 EXAMPLES</span></div>
+        <div class="example-tabs" id="exampleTabs"><button class="selected" data-key="fee">Fee reminder</button><button data-key="exam">Exam notice</button><button data-key="cancel">Cancellation</button><button data-key="batch">New batch</button><button data-key="holiday">Holiday</button></div>
+        <div class="compare"><article class="compare-card weak"><div class="compare-label"><span>01</span> WEAK PROMPT</div><p id="weakText">“Write a notice asking students to pay their fees.”</p><small>Missing audience, deadline, context and tone.</small></article><div class="arrow">→</div><article class="compare-card strong"><div class="compare-label"><span>02</span> IMPROVED APPROACH</div><p id="strongText">Assign a coaching-centre administrator role, identify students and parents as the audience, provide verified payment details, and request a concise, respectful reminder.</p><small>Specific · Contextual · Structured · Grounded</small></article></div>
+      </section>
+      <section class="panel method" id="method"><div class="section-head"><div><span class="eyebrow">03 / ENGINEERING METHOD</span><h2>How the makeover works</h2><p>A repeatable framework, not just a one-off rewrite.</p></div></div><div class="method-grid"><div><b class="method-icon">R</b><h3>Role</h3><p>Give the model a relevant professional perspective.</p></div><div><b class="method-icon">C</b><h3>Context</h3><p>Explain the situation, audience and verified facts.</p></div><div><b class="method-icon">T</b><h3>Task</h3><p>State the communication outcome precisely.</p></div><div><b class="method-icon">F</b><h3>Format</h3><p>Define structure, length, tone and output constraints.</p></div></div><div class="guardrail"><b>Factuality guardrail</b><p>Never fabricate dates, fees, schedules or contact details. Use [PLACEHOLDERS] for unknowns and review the final notice before publishing.</p></div></section>
+      <footer><span>PromptForge AI · Week 1 Prompt Makeover</span><span>Built as an educational prompt-engineering demo</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div><script src="app.js"></script>
+</body></html>
