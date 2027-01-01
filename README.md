@@ -97,7 +97,7 @@ The prompt studio creates a well-structured prompt; it does not generate or fact
 |---|---|---|
 | 1 | Prompt makeover | Documented; interactive demo included |
 | 2 | Fact-checked study notes | Prepared: notes, claim ledger, error audit and comparison workspace |
-| 3 | Prompt library for a job role | Planned |
+| 3 | Prompt library for a job role | Complete: 10 prompts, examples, few-shot pattern and EvidenceGate tool |
 | 4 | AI helper mini-tool | Planned |
 | 5–6 | Capstone: AI workflow for a real user | Planned |
 
@@ -136,4 +136,17 @@ Includes ten reusable prompts for first responses, policy explanations, troubles
 
 ### Original idea — EvidenceGate
 
-Week 3 includes **EvidenceGate**, an interactive customer-support reply auditor inspired by Week 2's fact-checking and claim-ledger workflow. It flags common risky promises, sensitive-data requests and missing evidence cues, then provides a copyable evidence-check prompt. The checker is a transparent heuristic (not an LLM or factual verifier); the score is not an accuracy percentage. See the [live EvidenceGate tool](https://mahirlokare.github.io/PromptForge-AI/week-3/#evidence-gate) and its [design, limitations and test cases](week-3/prompt-library.md#original-idea--evidencegate-week-2-fact-checking-applied-to-customer-support).
+Week 3 includes **EvidenceGate**, an interactive customer-support reply auditor inspired by Week 2's fact-checking and claim-ledger workflow. It flags common risky promises, sensitive-data requests and missing evidence cues, then provides a copyable evidence-check prompt. The checker is a transparent heuristic (not an LLM or factual verifier); numeric scoring was removed because phrase matching cannot establish factual accuracy. It now reports detected risk patterns and severity without claiming a safety guarantee. See the [live EvidenceGate tool](https://mahirlokare.github.io/PromptForge-AI/week-3/#evidence-gate) and its [design, limitations and test cases](week-3/prompt-library.md#original-idea--evidencegate-week-2-fact-checking-applied-to-customer-support).
+
+
+## Week 3 final submission checklist
+
+- [x] Ten customer-support prompts with role, context, task and output format.
+- [x] Example input and illustrative output for each prompt.
+- [x] Few-shot brand-voice examples.
+- [x] Searchable, filterable interactive prompt library with copy actions.
+- [x] Original EvidenceGate interactive support-reply triage tool, connecting Week 2 fact-checking to Week 3 customer support.
+- [x] Risk-control documentation, test matrix, limitations and human-review safeguards.
+- [x] Public Week 3 page: https://mahirlokare.github.io/PromptForge-AI/week-3/
+
+**Testing honesty:** Example outputs and test-matrix expected results are not presented as external-model test results. EvidenceGate uses local phrase-based heuristics and does not semantically verify claims against policy. Human review remains mandatory.
