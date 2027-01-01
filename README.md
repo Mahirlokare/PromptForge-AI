@@ -84,7 +84,7 @@ The prompt studio creates a well-structured prompt; it does not generate or fact
 | Week | Project | Status |
 |---|---|---|
 | 1 | Prompt makeover | Documented; interactive demo included |
-| 2 | Fact-checked study notes | Planned |
+| 2 | Fact-checked study notes | Prepared: notes, claim ledger, error audit and comparison workspace |
 | 3 | Prompt library for a job role | Planned |
 | 4 | AI helper mini-tool | Planned |
 | 5–6 | Capstone: AI workflow for a real user | Planned |
