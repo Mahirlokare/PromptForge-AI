@@ -23,14 +23,14 @@ It recognises common English and Hindi keywords and returns the matching shop in
 
 When a question is outside the supported intents, or asks for information the shop profile cannot confirm (for example, live stock of a specific item), ShopMate does not invent an answer. It says it does not have confirmed information and directs the customer to the shop.
 
-## Three required test conversations
+## Five documented sample test conversations
 
 See [test-conversations.md](test-conversations.md) for reproducible examples covering:
 - Opening hours and location.
 - Hindi delivery question and English UPI question.
 - Return policy followed by an unknown live-stock question.
 
-An additional out-of-scope test demonstrates the fallback.
+Additional tests cover out-of-scope requests and shop-name lookup.
 
 ## Implementation
 
